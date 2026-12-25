@@ -15,6 +15,6 @@ concurrency:
 
 jobs:
   ci:
-    uses: Polyfrost/polyfrost-gradle/.github/workflows/mod-ci.yml@v1
+    uses: Polyfrost/polyfrost-gradle/.github/workflows/mod-ci.yml@05bcab3f4ab71448be13746d63d832440c0e0a75
     with:
       smoke-test: true
